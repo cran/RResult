@@ -1,0 +1,32 @@
+Package: RResult
+Type: Package
+Title: Live Interactive Inspection of 'R' Objects
+Version: 0.1.1
+Date: 2026-11-05
+Authors@R: person("Yuxuan", "He", email = "heyuxuan0525@outlook.com",
+    role = c("aut", "cre"), comment = c(ORCID = "0009-0007-1149-5554"))
+Description: A local 'shiny' workspace for bounded, on-demand inspection of 'R'
+    objects, dense and sparse matrices, data frames, statistical models, tests,
+    principal components, constrained ordinations, additive models, ROC curves,
+    differential-expression results, clusters, and time series. Visual reports combine
+    key metrics, interactive chart choices, and downloadable results. Object
+    inspection, data providers, statistical adapters, and presentation are
+    separated, with conservative handling of unfamiliar classes and bindings.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: shiny (>= 1.8.0), htmltools, ggplot2 (>= 3.4.0), jsonlite,
+        methods, stats, utils, grDevices, grid
+Suggests: ggrepel
+Enhances: Matrix, survival, lme4, nlme, MASS, lmerTest, emmeans, mgcv,
+        DESeq2, S4Vectors, SeuratObject (>= 5.0.0),
+        SummarizedExperiment, SingleCellExperiment, SpatialExperiment,
+        edgeR, limma, DOSE
+Config/testthat/edition: 3
+RoxygenNote: 7.3.3
+NeedsCompilation: no
+Packaged: 2026-11-05 00:47:21 UTC; xuanjiu
+Author: Yuxuan He [aut, cre] (ORCID: <https://orcid.org/0009-0007-1149-5554>)
+Maintainer: Yuxuan He <heyuxuan0525@outlook.com>
+Repository: CRAN
+Date/Publication: 2026-12-11 10:12:11 UTC
